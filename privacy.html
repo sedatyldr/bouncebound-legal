@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>GİZLİLİK<br>PRIVACY</h1>
-<nav><a href="#tr">TÜRKÇE</a><a href="#en">ENGLISH</a><a href="index.html">ANA SAYFA</a></nav>
+<nav><a href="#tr">TÜRKÇE</a><a href="#en">ENGLISH</a><a href="season-rules.html">SEZON KURALLARI</a><a href="index.html">ANA SAYFA</a></nav>
 <p class="note">Son güncelleme / Last updated: 2026-12-11</p>
 
 <section class="lang" id="tr" lang="tr">
@@ -24,8 +24,17 @@
 <tr><td>Reklam verileri (reklam kimliği, cihaz bilgisi, IP'den yaklaşık konum)</td><td>Reklamlar; gerektiğinde iznin ile (UMP / iOS ATT)</td><td>Google AdMob</td></tr>
 <tr><td>Rastgele hesap kimliğin ve tur numarası (yalnızca 2× altın reklamını izlediğinde)</td><td>Ödülün gerçekten izlendiğini sunucuda doğrulamak (AdMob sunucu tarafı doğrulama)</td><td>Google AdMob → Supabase</td></tr>
 <tr><td>Çökme ve hata raporları (çökme kayıtları, hata mesajları, cihaz modeli, işletim sistemi ve uygulama sürümü, rastgele bir kurulum kimliği; ad, e-posta veya hesap kimliği yok)</td><td>Çökmeleri bulup düzeltmek</td><td>Unity Technologies (Unity Diagnostics), bizim adımıza işler; 90 gün saklanır</td></tr>
+<tr><td>Sezon sıralamaların ve ödül kayıtların (sezon, sıra, altın miktarı, ödül durumu), ödüle uygunluk kontrolleri (hesap bağlı mı, sezondaki tur sayısı, hesap işaretli mi)</td><td>Haftalık ve aylık sezon ödüllerini hesaplamak ve vermek, hileyi önlemek</td><td>Supabase; hesabını silene kadar</td></tr>
+<tr><td>Aylık ilk 3 için tur istatistikleri (tur sayısı, en iyi ve ortanca skor, en yüksek tırmanma hızı, önceki rekora göre skor sıçraması)</td><td>Ödülleri vermeden önce elle hile kontrolü</td><td>Supabase; yalnızca SDT Games görür</td></tr>
+<tr><td>Aylık şampiyonun kostüm tasarımı e-postası (e-posta adresi, kullanıcı adı, gönderilen görseller ve açıklama, yazışma)</td><td>Kostümü tasarlayıp oyuna eklemek, seninle yazışmak</td><td>E-posta kutumuz; kostüm yayımlandıktan sonra 12 ay saklanır, istersen daha önce sileriz</td></tr>
+<tr><td>Cihaz doğrulama sonucu (Android'de Google Play Integrity, iOS'ta Apple App Attest): yalnızca son başarılı doğrulamanın zamanı ve platform</td><td>Uygulamanın ve cihazın gerçek olduğunu kontrol ederek hileyi önlemek</td><td>Supabase, hesabınla birlikte; cihaz kimliği saklamayız</td></tr>
 </table>
 <p>Analitik servisi kullanmıyoruz. Kişisel verileri satmayız. Misafir olarak oynarken hiçbir kişisel bilgi vermezsin: otomatik oluşturulan anonim hesap yalnızca oyun verisi tutar.</p>
+<h3>SEZON ÖDÜLLERİ VE CİHAZ DOĞRULAMA</h3>
+<p><b>Ödüller.</b> Her sezon kapandığında sıranı, ödülünü ve ödüle uygunluğunu (Google veya Apple ile bağlı hesap, en az 20 kabul edilmiş tur, işaretlenmemiş hesap) sunucumuzda hesaplar ve kaydederiz. Aylık ilk 3'ü ödül vermeden önce tur istatistiklerine bakarak elle inceleriz; şüpheli skor sıçramaları da incelenebilir. Kurallar: <a href="season-rules.html#tr">Sezon kuralları</a>.</p>
+<p><b>Kostüm tasarımı e-postaları.</b> Aylık şampiyon olup bize kostüm tasarımı gönderirsen e-posta adresini, kullanıcı adını, gönderdiğin görselleri, açıklamayı ve yazışmamızı yalnızca kostümü yapmak için kullanırız. Bunları kostüm oyunda yayımlandıktan sonra 12 ay saklar, sonra sileriz. İstersen daha önce silmemiz için bize yazabilirsin. Kostümün kendisi ve tasarımcı olarak kullanıcı adın oyunda kalır (lisans: sezon kuralları).</p>
+<p><b>Cihaz doğrulama.</b> Hileyi önlemek için uygulama, Android'de Google Play Integrity, iOS'ta Apple App Attest ile uygulamanın ve cihazın gerçek olup olmadığını sorabilir. Sunucumuz sonucu kontrol eder ve hesabınla birlikte yalnızca doğrulamanın zamanını ve platformu (Android / iOS) saklar. Cihaz kimliği saklamayız. Doğrulama isteğini Google ve Apple kendi gizlilik politikalarına göre işler. Bu kontrol açıldığında sezon ödülleri için doğrulanmış cihaz gerekir.</p>
+<p>Hesabını sildiğinde ödül kayıtların ve doğrulama sonucun da silinir.</p>
 <h3>VERİLERİNİ SİLMEK</h3>
 <p>Oyunda <b>Ayarlar → Hesabı sil</b> hesabını ve sunucudaki tüm oyun verilerini hemen siler (iki adımlı onay). Uygulamayı kaldırmak sunucudaki hesabı silmez. Ayrıntılar: <a href="delete-account.html#tr">Hesap silme</a>.</p>
 <h3>YAŞ</h3>
@@ -47,8 +56,17 @@
 <tr><td>Advertising data (advertising id, device info, approximate location from IP)</td><td>Ads, with your consent where required (UMP / iOS ATT)</td><td>Google AdMob</td></tr>
 <tr><td>Your random account id and the run number (only when you watch the 2× gold ad)</td><td>Verify on our server that the reward ad was really watched (AdMob server-side verification)</td><td>Google AdMob → Supabase</td></tr>
 <tr><td>Crash and error reports (crash logs, error messages, device model, OS version, app version, a random installation id; no name, email or account id)</td><td>Find and fix crashes</td><td>Unity Technologies (Unity Diagnostics), as our processor; kept 90 days</td></tr>
+<tr><td>Your season rankings and reward records (season, rank, gold amount, reward status), reward eligibility checks (account linked or not, runs in the season, account flagged or not)</td><td>Calculate and give weekly and monthly season rewards; prevent cheating</td><td>Supabase; until you delete your account</td></tr>
+<tr><td>Run statistics of the monthly top 3 (run count, best and median score, highest climb rate, score jump compared with the previous best)</td><td>Manual cheat check before rewards are released</td><td>Supabase; seen only by SDT Games</td></tr>
+<tr><td>A monthly champion's skin design email (email address, username, the images and description sent, our correspondence)</td><td>Design the skin, add it to the game and write back to you</td><td>Our mailbox; kept until 12 months after the skin is published, deleted earlier on request</td></tr>
+<tr><td>Device integrity result (Google Play Integrity on Android, Apple App Attest on iOS): only the time of the last successful check and the platform</td><td>Prevent cheating by checking that the app and device are genuine</td><td>Supabase, with your account; we store no device identifiers</td></tr>
 </table>
 <p>We do not use an analytics service. We do not sell personal data. Guests play without giving any personal information: the automatically created anonymous account holds only game data.</p>
+<h3>SEASON REWARDS AND DEVICE INTEGRITY</h3>
+<p><b>Rewards.</b> When a season closes, our server calculates and records your rank, your reward and whether you are eligible (account linked to Google or Apple, at least 20 accepted runs, account not flagged). Before releasing their rewards we review the monthly top 3 by hand using their run statistics; suspicious score jumps may also be reviewed. The rules: <a href="season-rules.html#en">Season rules</a>.</p>
+<p><b>Skin design emails.</b> If you are a monthly champion and send us a skin design, we use your email address, username, the images and description you send and our correspondence only to make the skin. We keep them until 12 months after the skin is published in the game, then delete them. You can write to us to have them deleted earlier. The skin itself and your username as its creator stay in the game (licence: see the season rules).</p>
+<p><b>Device integrity.</b> To prevent cheating, the app may ask Google Play Integrity (Android) or Apple App Attest (iOS) whether the app and the device are genuine. Our server checks the answer and stores only the time of the check and the platform (Android / iOS) with your account. We do not store device identifiers. Google and Apple process the request under their own privacy policies. When this check is turned on, a verified device is required for season rewards.</p>
+<p>When you delete your account, your reward records and integrity result are deleted too.</p>
 <h3>DELETING YOUR DATA</h3>
 <p>In the game, <b>Settings → Delete account</b> deletes your account and all game data on our server immediately (two-step confirmation). Uninstalling the app does not delete the server account. Details: <a href="delete-account.html#en">Delete account</a>.</p>
 <h3>AGE</h3>
