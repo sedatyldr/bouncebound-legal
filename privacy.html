@@ -22,6 +22,7 @@
 <tr><td>Skorlar ve tur istatistikleri (yükseklik, süre, platform, flip, coin), altın, sahip olunan ve giyilen kostümler</td><td>Sıralamalar, altın ekonomisi, hile kontrolleri</td><td>Supabase</td></tr>
 <tr><td>Google / Apple girişinden e-posta adresi (yalnızca giriş yaparsan)</td><td>Hesabını kurtarmak, hesabınla ilgili seninle iletişim kurmak</td><td>Supabase Auth; diğer oyunculara asla gösterilmez</td></tr>
 <tr><td>Reklam verileri (reklam kimliği, cihaz bilgisi, IP'den yaklaşık konum)</td><td>Reklamlar; gerektiğinde iznin ile (UMP / iOS ATT)</td><td>Google AdMob</td></tr>
+<tr><td>Rastgele hesap kimliğin ve tur numarası (yalnızca 2× altın reklamını izlediğinde)</td><td>Ödülün gerçekten izlendiğini sunucuda doğrulamak (AdMob sunucu tarafı doğrulama)</td><td>Google AdMob → Supabase</td></tr>
 <tr><td>Oyun içi analitik olayları (isim, e-posta veya kimlik içermez)</td><td>Oyunu geliştirmek</td><td>Analitik sağlayıcı (etkinleştirildiğinde)</td></tr>
 </table>
 <p>Kişisel verileri satmayız. Misafir olarak oynarken hiçbir kişisel bilgi vermezsin: otomatik oluşturulan anonim hesap yalnızca oyun verisi tutar.</p>
@@ -44,6 +45,7 @@
 <tr><td>Scores and run statistics (height, duration, platforms, flips, coins), gold, owned and equipped skins</td><td>Leaderboards, the gold economy, cheat checks</td><td>Supabase</td></tr>
 <tr><td>Email address from Google / Apple sign-in (only if you sign in)</td><td>Recover your account; contact you about it</td><td>Supabase Auth; never shown to other players</td></tr>
 <tr><td>Advertising data (advertising id, device info, approximate location from IP)</td><td>Ads, with your consent where required (UMP / iOS ATT)</td><td>Google AdMob</td></tr>
+<tr><td>Your random account id and the run number (only when you watch the 2× gold ad)</td><td>Verify on our server that the reward ad was really watched (AdMob server-side verification)</td><td>Google AdMob → Supabase</td></tr>
 <tr><td>Gameplay analytics events (no name, email or id)</td><td>Improve the game</td><td>Analytics provider (when enabled)</td></tr>
 </table>
 <p>We do not sell personal data. Guests play without giving any personal information: the automatically created anonymous account holds only game data.</p>
